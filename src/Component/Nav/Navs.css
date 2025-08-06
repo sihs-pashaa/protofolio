@@ -1,0 +1,186 @@
+/* 
+.navpage1{
+box-shadow: 0 0 25px #3574ea;
+position: fixed;
+width: 100%;
+top: 0;
+left: 0;
+z-index: 2222;
+transition: .3s ease-in;
+overflow: hidden;
+}
+.navpage1-bg{
+  background-color: rgba(0, 0, 0, .9);
+}
+
+.icon-circle {
+  width: 47px;
+  height: 47px;
+  display: flex;
+  align-items: center ;
+  justify-content: center ;
+  border-radius: 50%;
+  border: 1px solid white !important; 
+  text-align: center ;
+  margin: 0 5px ;
+  transition: 0.3s;
+  position: relative;
+}
+.icon-circle i {
+  font-size: 1.3rem !important; 
+  position: absolute;
+  margin: 5px -8px;
+  color: white;
+}
+.icon-circle:hover {
+  background-color: white;
+}
+.icon-circle:hover i {
+  color: black;
+} */
+/* ////////////////////////////    جزء الصوره       //////////////////////// */
+
+/* .navpage1 {
+  background-color: transparent;
+  transition: background-color 0.3s ease;
+}
+
+.navpage1-bg {
+  background-color: #121212;
+}
+
+
+.letCon {
+  width: 250px;
+  height: 50px;
+  color: white !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid white !important;
+  text-align: center;
+  position: relative;
+  overflow: hidden; 
+  z-index: 1; 
+}
+
+.letbefore {
+  position: relative;
+  display: inline-block;
+}
+
+.letbefore::before {
+  content: "";
+  width: 0%;
+  height: 100%; 
+  position: absolute;
+  background-color: #fff;
+  left: 0;
+  top: 0;
+  z-index: -1; 
+  transition: width 0.3s ease-in-out;
+}
+
+.letbefore:hover::before {
+  width: 100%; 
+}
+
+.letbefore:hover {
+  color: #121212; 
+} */
+
+
+/* ............................................................. */
+
+/* تنسيق الـ Navbar */
+.navpage1 {
+  box-shadow: 5px 5px 30px #3574ea;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 2222;
+  transition: .3s ease-in;
+  overflow: hidden;
+}
+
+.navpage1-bg {
+  background-color: rgba(0, 0, 0, .9);
+}
+
+/* تنسيق الأيقونات */
+.icon-circle {
+  width: 47px;
+  height: 47px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid white !important;
+  text-align: center;
+  margin: 0 5px;
+  transition: 0.3s;
+  position: relative;
+}
+
+.icon-circle i {
+  font-size: 1.3rem !important;
+  position: absolute;
+  margin: 5px -8px;
+  color: white;
+}
+
+.icon-circle:hover {
+  background-color: white;
+}
+
+.icon-circle:hover i {
+  color: black;
+}
+
+/* تنسيق الزر "Let's Connect" */
+/* تنسيق الزر "Let's Connect" */
+/* تنسيق الزر "Let's Connect" */
+.letCon {
+  width: 250px;
+  height: 50px;
+  color: white !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid white !important;
+  text-align: center;
+  position: relative;
+  z-index: 2; /* النص في المقدمة */
+  overflow: hidden;
+}
+
+.letbefore {
+  position: relative;
+  display: inline-block;
+  z-index: 1; /* لضمان أن ::before في الخلف */
+}
+
+.letbefore::before {
+  content: "";
+  width: 0%; /* يبدأ من 0% */
+  height: 100%;
+  position: absolute;
+  background-color: #fff;
+  left: 0;
+  top: 0;
+  z-index: -1; /* الخط في الخلف */
+  transition: width 0.3s ease-in-out;
+}
+
+/* عند التمرير على الزر */
+.letbefore:hover::before {
+  width: 100%; /* تمدد الخط ليغطي الزر بالكامل */
+}
+
+.letbefore:hover {
+  color: #121212; /* تغيير لون النص عند hover */
+}
+
+
+
